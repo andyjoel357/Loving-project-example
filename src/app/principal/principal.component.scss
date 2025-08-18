@@ -1,0 +1,22 @@
+.boton-verde, .boton-rojo {
+  padding: 10px 30px;
+  font-size: 1.2rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.boton-verde {
+  background-color: #4CAF50;
+  color: white;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+}
+
+.boton-rojo {
+  background-color: #f44336;
+  color: white;
+  position: relative;
+}

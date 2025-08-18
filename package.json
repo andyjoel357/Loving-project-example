@@ -8,6 +8,7 @@
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "serve:ssr:loving-project": "node dist/loving-project/server/server.mjs"
+    
   },
   "private": true,
   "dependencies": {
